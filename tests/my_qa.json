@@ -1,0 +1,122 @@
+[
+  {
+    "question": "How many earned leaves do I get in a year?",
+    "section": "4.2",
+    "category": "direct"
+  },
+  {
+    "question": "What is the home internet allowance per month?",
+    "section": "5.3",
+    "category": "direct"
+  },
+  {
+    "question": "What is the monthly mobile phone allowance?",
+    "section": "7.4",
+    "category": "direct"
+  },
+  {
+    "question": "How often must passwords be changed?",
+    "section": "9.6",
+    "category": "direct"
+  },
+  {
+    "question": "How many hours of learning should an employee complete in a calendar year?",
+    "section": "18.1",
+    "category": "direct"
+  },
+  {
+    "question": "When is salary paid each month?",
+    "section": "17.1",
+    "category": "direct"
+  },
+  {
+    "question": "What is the hotel limit per night in Pune for grade G2?",
+    "section": "6.2",
+    "category": "table_city"
+  },
+  {
+    "question": "What is the hotel limit in Mumbai for grade G3?",
+    "section": "6.2",
+    "category": "table_city"
+  },
+  {
+    "question": "What is the notice period for a confirmed employee in grade G2?",
+    "section": "8.1",
+    "category": "table"
+  },
+  {
+    "question": "What is the group health insurance cover per family per year?",
+    "section": "11.1",
+    "category": "direct"
+  },
+  {
+    "question": "Can I take earned leave during probation?",
+    "section": "4.2",
+    "category": "exception"
+  },
+  {
+    "question": "Can casual leave be combined with earned leave if a public holiday falls between them?",
+    "section": "3.3",
+    "category": "exception"
+  },
+  {
+    "question": "Can I work from outside India for two weeks?",
+    "section": "5.4",
+    "category": "exception"
+  },
+  {
+    "question": "How much RAM do developers get in their laptop?",
+    "section": "9.1",
+    "category": "rephrased"
+  },
+  {
+    "question": "Can I WFH on Friday?",
+    "section": "5.1",
+    "category": "rephrased"
+  },
+  {
+    "question": "How much per kilometre can I claim for petrol when using my own car for office work?",
+    "section": "6.5",
+    "category": "rephrased"
+  },
+  {
+    "question": "Is free counselling available for employees and their family?",
+    "section": "11.6",
+    "category": "rephrased"
+  },
+  {
+    "question": "How many casual leaves do I get and how many sick leaves do I get?",
+    "section": "4.1",
+    "category": "two_part"
+  },
+  {
+    "question": "How long is probation and when are performance reviews held?",
+    "section": "13.1",
+    "category": "two_part"
+  },
+  {
+    "question": "Under the 2023 work from home policy, how many days can I work from home?",
+    "section": "5.1",
+    "category": "superseded_trap"
+  },
+  {
+    "question": "Does the company pay for my gym membership?",
+    "section": null,
+    "category": "not_covered"
+  },
+  {
+    "question": "Can I bring my pet dog to the office?",
+    "section": null,
+    "category": "not_covered"
+  },
+  {
+    "question": "Does the company provide a free bus from the railway station?",
+    "section": null,
+    "category": "not_covered"
+  },
+  {
+    "question": "Does the office cafeteria serve free lunch every day?",
+    "section": null,
+    "category": "not_covered"
+  }
+]
